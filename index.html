@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Mondrian</title>
+    <style>
+        :root{ --stroke: 1.2vw; }
+
+        *{ box-sizing: border-box; }
+        body{
+            margin:0;
+            background:#f6f7f8;
+            font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+        }
+
+        .mondrian{
+            display:grid;
+            grid-template-columns: repeat(5, 1fr) 1.2fr 1.2fr 0.5fr;
+            grid-template-rows: 11vw repeat(5, 13vw) 11vw 6.5vw 6.5vw;
+            gap: var(--stroke);
+            padding: var(--stroke);
+            background:#000;
+            max-width:min(96vw,1200px);
+            margin:40px auto;
+            box-shadow:1px 3px 18px rgba(0,0,0,.35);
+        }
+        .mondrian > li{
+            list-style:none;
+            min-height:0;
+            background:#ddd;
+        }
+
+        .mondrian > li:nth-child(1){  grid-column: span 2; background:#E5EEEB; }
+        .mondrian > li:nth-child(2){  grid-column: span 3; background:#F2E7D5; }
+        .mondrian > li:nth-child(3){  grid-column: span 2; background:#F2C968; }
+        .mondrian > li:nth-child(4){  grid-row: span 6;   background:#FCFDE7; }
+        .mondrian > li:nth-child(5){  grid-row: span 2;   background:#FBFDE7; }
+        .mondrian > li:nth-child(6){  grid-column: span 4; grid-row: span 4; background:#D62D24; }
+        .mondrian > li:nth-child(7){  grid-row: span 2; grid-column: span 2; background:#EDCC6B; }
+        .mondrian > li:nth-child(8){  grid-row: span 3;   background:#E1EAE5; }
+        .mondrian > li:nth-child(9){  grid-row: span 2;   background:#DFE5D0; }
+        .mondrian > li:nth-child(10){ grid-row: span 2;   background:#F2EEE2; }
+        .mondrian > li:nth-child(11){ grid-row: span 2; grid-column: span 2; background:#130409; }
+        .mondrian > li:nth-child(12){ grid-column: span 2; background:#C0BFBA; }
+        .mondrian > li:nth-child(13){ grid-column: span 2; background:#D6DEE0; }
+        .mondrian > li:nth-child(14){ grid-row: span 3;   background:#F4C65A; }
+        .mondrian > li:nth-child(15){ grid-column: span 2; background:#DEE2D4; }
+        .mondrian > li:nth-child(16){ grid-row: span 2; grid-column: span 2; background:#241785; }
+        .mondrian > li:nth-child(17){ grid-row: span 3;   background:#D73630; }
+        .mondrian > li:nth-child(18){ grid-column: span 2; grid-row: span 2; background:#E3DED9; }
+        .mondrian > li:nth-child(19){ grid-column: span 2; background:#0B0205; }
+        .mondrian > li:nth-child(20){ grid-column: span 4; background:#E0E0DF; }
+    </style>
+</head>
+<body>
+
+<ul class="mondrian">
+    <li></li><li></li><li></li><li></li><li></li>
+    <li></li><li></li><li></li><li></li><li></li>
+    <li></li><li></li><li></li><li></li><li></li>
+    <li></li><li></li><li></li><li></li><li></li>
+</ul>
+
+</body>
+</html>
